@@ -27,6 +27,7 @@ canonifyURLs = true
   tocopen = true
   disableThemeToggle = false
   env = "production"
+  adsenseClient = "ca-pub-2427671499257073"
   homeTitle = "ClueMasters: escape rooms y juegos de misterio para jugar en casa"
 
   [params.homeInfoParams]

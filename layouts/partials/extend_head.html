@@ -1,2 +1,10 @@
-{{- /* Vacío a propósito: el tema PaperMod ya genera canonical, descripción, Open Graph,
-     Twitter y datos estructurados. Este archivo los duplicaba (auditoría SEO, 22 nov 2026). */ -}}
+{{- /* El tema PaperMod ya genera canonical, descripción, Open Graph, Twitter y datos
+     estructurados; aquí no se duplican (auditoría SEO, 22 nov 2026).
+     Solo va el código de Google AdSense (verificación de la web y bloques manuales).
+     Sin anuncios automáticos: se dejan desactivados en el panel de AdSense. */ -}}
+{{- with site.Params.adsenseClient }}
+{{- if or hugo.IsProduction (eq site.Params.env "production") }}
+<meta name="google-adsense-account" content="{{ . }}">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+{{- end }}
+{{- end }}

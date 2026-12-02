@@ -25,6 +25,12 @@ Este sitio utiliza cookies propias y de terceros para mejorar tu experiencia de 
 
 Algunos enlaces llevan a tiendas externas (como Amazon). Si haces clic y compras, podríamos recibir una comisión sin que suponga un coste adicional para ti. Estas cookies son gestionadas por terceros.
 
+## Publicidad (Google AdSense)
+
+Este sitio puede mostrar anuncios de **Google AdSense**, un servicio de Google Ireland Limited. Google y sus socios pueden usar cookies para mostrar anuncios basados en tus visitas a este y otros sitios web. En el Espacio Económico Europeo, Reino Unido y Suiza solo se usan cookies publicitarias si das tu consentimiento en el mensaje que aparece al entrar; si no lo das, los anuncios no son personalizados.
+
+Puedes desactivar la publicidad personalizada en la [configuración de anuncios de Google](https://adssettings.google.com/) y consultar cómo usa Google los datos en [Cómo utiliza Google la información de los sitios que usan sus servicios](https://policies.google.com/technologies/partner-sites).
+
 ## Tus derechos
 
 Puedes solicitar el acceso, modificación o eliminación de tus datos personales usando el formulario en la página [Contacto](/contacto/).
