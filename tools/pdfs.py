@@ -239,6 +239,33 @@ def bingo():
     ]
 
 
+def crimen():
+    import json
+    data = json.loads((IMG / "crimen-logica" / "puzles.json").read_text(encoding="utf-8"))
+    reglas = ["En cada <b>fila</b> y en cada <b>columna</b> del plano hay exactamente <b>una persona</b> (sospechosos y víctima).",
+              "Nadie puede estar en una casilla con un mueble alto: mesa, estantería, planta, piano, fogones, chimenea o árbol. "
+              "En sillas, sofás, camas y en el coche sí se puede estar.",
+              "«Justo al lado» significa en una casilla vecina por un lado (arriba, abajo, izquierda o derecha), no en diagonal.",
+              "El <b>culpable</b> es el único sospechoso que estaba en la misma habitación que la víctima.",
+              "Usa las pistas para colocar a todos. Apunta las iniciales a lápiz y tacha casillas imposibles."]
+    pages = [cover("Puzles de lógica criminal", "4 casos para imprimir: fácil, medio, difícil y uno de Navidad",
+                   [("Jugadores", "1 o más (también por equipos)"), ("Edad", "Desde 10 años; el de Navidad, desde 8 con ayuda"),
+                    ("Duración", "5–30 minutos por caso")], reglas)]
+    for d in data:
+        pistas = "".join(f"<li>{c}</li>" for c in d["pistas"])
+        pages.append(page(f'<div style="text-align:center"><img src="{(IMG / "crimen-logica" / (d["id"] + ".svg")).as_uri()}" '
+                          f'style="max-height:165mm;max-width:100%"></div><h2>Caso {d["nivel"].lower()}: pistas</h2><ol>{pistas}</ol>'
+                          '<p><b>¿Quién es el culpable?</b> ______________________</p>'))
+    culp = "".join(f"<li><b>{d['titulo']}</b>: {d['culpable']}</li>" for d in data)
+    for k in (0, 2):
+        imgs = "".join(f'<img src="{(IMG / "crimen-logica" / (d["id"] + "-solucion.svg")).as_uri()}" '
+                       'style="height:112mm;margin:0 2mm">' for d in data[k:k + 2])
+        head = f'<h2>Soluciones (no mires antes)</h2><ul style="margin:0 0 3mm">{culp}</ul>' if k == 0 else ""
+        pages.append(page(f'{head}<div style="text-align:center">{imgs}</div>'))
+    pages.append(more())
+    return "puzles-logica-criminal", pages
+
+
 def build(name, pages):
     OUT.mkdir(parents=True, exist_ok=True)
     doc = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(pages)}</body></html>'
@@ -246,9 +273,10 @@ def build(name, pages):
         src = Path(tmp) / f"{name}.html"
         src.write_text(doc, encoding="utf-8")
         out = OUT / f"{name}.pdf"
+        out.unlink(missing_ok=True)
         subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                         f"--print-to-pdf={out}", src.as_uri()], check=True, capture_output=True, timeout=120)
-        for _ in range(20):  # Edge a veces termina antes de escribir el fichero
+        for _ in range(60):  # Edge a veces termina antes de escribir el fichero
             if out.exists():
                 break
             time.sleep(0.5)
@@ -257,6 +285,6 @@ def build(name, pages):
 
 if __name__ == "__main__":
     import sys
-    games = {f.__name__: f for f in (navidad, museo, adviento, adultos, bingo)}
+    games = {f.__name__: f for f in (navidad, museo, adviento, adultos, bingo, crimen)}
     for name in (sys.argv[1:] or games):
         build(*games[name]())

@@ -131,7 +131,7 @@ Las preguntas, sin respuestas, también están en el [PDF del bingo](/pdf/bingo-
 ## Preguntas frecuentes
 
 ### ¿Qué juegos hacer en Nochebuena con adultos?
-Los que dan conversación y risas sin levantarse de la mesa: Código Secreto, Black Stories, mímica de películas, el trivial de Navidad por equipos o el amigo invisible con pistas. Si os apetece algo más elaborado, un [escape room casero para adultos](/posts/escape-room-en-casa-por-menos-de-20-euros/) se monta en 30 minutos.
+Los que dan conversación y risas sin levantarse de la mesa: Código Secreto, Black Stories, mímica de películas, el trivial de Navidad por equipos o el amigo invisible con pistas. Para los que hacen sudokus, un [murdoku de Navidad para imprimir](/posts/murdoku-gratis-para-imprimir/) (¿quién se comió el turrón de la abuela?). Si os apetece algo más elaborado, un [escape room casero para adultos](/posts/escape-room-en-casa-por-menos-de-20-euros/) se monta en 30 minutos.
 
 ### ¿Qué juegos hacer en Nochebuena con niños pequeños?
 Para 4–6 años: el bingo navideño (con un mayor al lado si aún no leen), mímica de animales del belén y la búsqueda de un regalo escondido con pistas de dibujos. Partidas cortas, de 10–15 minutos, y premios pequeños para todos.
