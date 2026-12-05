@@ -146,9 +146,9 @@ Sí: las 24 tarjetas de retos y las soluciones están en el PDF gratuito del pri
 
 ### Un misterio en 24 capítulos
 
-En Little Crayon Studio estamos terminando **El Misterio de la Navidad Robada**, un libro-calendario de Adviento para niños de 6 a 10 años. Cada día abren una puerta, leen un capítulo ilustrado y resuelven un reto (laberintos, códigos secretos, sopas de letras, sudokus…). Con las pistas van descartando sospechosos hasta descubrir en Nochebuena quién robó el saco de Papá Noel.
+En Little Crayon Studio hemos publicado **[El Misterio de la Navidad Robada](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21)**, un libro-calendario de Adviento para niños de 6 a 10 años. Cada día abren una puerta, leen un capítulo ilustrado y resuelven un reto (laberintos, códigos secretos, sopas de letras, sudokus…). Con las pistas van descartando sospechosos hasta descubrir en Nochebuena quién robó el saco de Papá Noel.
 
-Lo enlazaremos aquí en cuanto esté disponible en Amazon.
+👉 [Ver El Misterio de la Navidad Robada en Amazon](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21)
 
 ### Calendarios de Adviento de juegos de escape
 

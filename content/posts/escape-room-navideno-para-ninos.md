@@ -170,8 +170,8 @@ Lo ideal son de 2 a 5. Si son más, haz dos equipos con dos copias del juego y q
 
 ## ¿Os ha gustado? Un misterio para los 24 días de Adviento
 
-Si a tus hijos les engancha esto de ser detectives, en Little Crayon Studio estamos terminando **El Misterio de la Navidad Robada**. Es un libro-calendario de Adviento para niños de 6 a 10 años: del 1 al 24 de diciembre abren una puerta cada día, leen un capítulo ilustrado y resuelven un reto (laberintos, códigos secretos, sopas de letras, sudokus…) para descubrir en Nochebuena quién robó el saco mágico de Papá Noel.
+Si a tus hijos les engancha esto de ser detectives, en Little Crayon Studio hemos publicado **[El Misterio de la Navidad Robada](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21)**. Es un libro-calendario de Adviento para niños de 6 a 10 años: del 1 al 24 de diciembre abren una puerta cada día, leen un capítulo ilustrado y resuelven un reto (laberintos, códigos secretos, sopas de letras, sudokus…) para descubrir en Nochebuena quién robó el saco mágico de Papá Noel.
 
-Lo enlazaremos aquí en cuanto esté disponible en Amazon.
+👉 [Ver El Misterio de la Navidad Robada en Amazon](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21)
 
 Y si buscas un escape room para adultos o adolescentes, prueba con nuestro [escape room en casa por menos de 20 €](/posts/escape-room-en-casa-por-menos-de-20-euros/).

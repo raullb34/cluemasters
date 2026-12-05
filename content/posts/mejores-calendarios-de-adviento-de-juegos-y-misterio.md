@@ -2,7 +2,7 @@
 title: "Calendarios de Adviento de Juegos, Escape Room y Misterio 2026: Guía por Edades"
 description: "Calendarios de Adviento de juegos por edades: escape room EXIT, puzles, experimentos de ciencia, libros de misterio y una opción casera gratis en PDF."
 date: 2026-11-11
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["calendario de adviento", "navidad", "niños", "regalos", "escape room"]
 categories: ["Comparativas"]
@@ -59,7 +59,7 @@ Un libro con 24 capítulos, uno por día, en el que el niño hace de detective: 
 - **Lo mejor:** no hace falta montar nada, sirve para jugar solo y fomenta la lectura.
 - **A tener en cuenta:** busca uno con soluciones al final para los adultos.
 
-En Little Crayon Studio estamos terminando **El Misterio de la Navidad Robada**: 24 capítulos ilustrados en los que la Inspectora Pía y el lector descartan sospechosos hasta descubrir quién robó el saco de Papá Noel. Lo enlazaremos aquí en cuanto esté a la venta.
+En Little Crayon Studio hemos publicado **[El Misterio de la Navidad Robada](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21)**: 24 capítulos ilustrados en los que la Inspectora Pía y el lector descartan sospechosos hasta descubrir quién robó el saco de Papá Noel.
 
 👉 [Ver libros-calendario de Adviento de misterio en Amazon](https://www.amazon.es/s?k=libro+calendario+de+adviento+misterio+ni%C3%B1os&tag=cluemasters05-21)
 

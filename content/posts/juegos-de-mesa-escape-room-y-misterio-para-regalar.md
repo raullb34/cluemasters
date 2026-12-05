@@ -2,7 +2,7 @@
 title: "Juegos de Mesa de Escape Room y Misterio para Regalar en Navidad 2026"
 description: "Juegos de mesa de escape room y misterio para regalar: EXIT, Unlock!, Sherlock Holmes Detective Asesor, MicroMacro, Mysterium y Cluedo Junior, por edades."
 date: 2026-11-20
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["juegos de mesa", "escape room", "regalos", "navidad", "misterio"]
 categories: ["Comparativas"]
@@ -120,7 +120,7 @@ Cartas con enigmas macabros de pensamiento lateral: uno conoce la solución y lo
 Si el regalo es para un niño de 6 a 10 años, un libro de retos puede funcionar mejor que un juego de reglas:
 
 - **[El Laboratorio de Navidad](https://www.amazon.es/dp/B0HQX3DJLQ?tag=cluemasters05-21):** calendario de Adviento con 24 experimentos de ciencia fáciles, misiones secretas con QR y dibujos para colorear (de 6 a 10 años).
-- **El Misterio de la Navidad Robada:** 24 capítulos de detectives con la Inspectora Pía. Lo enlazaremos aquí en cuanto esté a la venta.
+- **[El Misterio de la Navidad Robada](https://www.amazon.es/dp/B0HTDT8WXN?tag=cluemasters05-21):** 24 capítulos de detectives con la Inspectora Pía.
 
 Y si prefieres algo gratis para probar antes de comprar, tienes nuestro [escape room navideño para niños](/posts/escape-room-navideno-para-ninos/) y el de [menos de 20 € para adultos](/posts/escape-room-en-casa-por-menos-de-20-euros/).
 

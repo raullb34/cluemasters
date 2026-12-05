@@ -33,7 +33,7 @@ Las palabras clave son una primera apuesta. Cuando Search Console tenga datos nu
 Fuente de las búsquedas: [tendencias-2026-11.md](tendencias-2026-11.md).
 
 ## Tareas sueltas
-- [ ] Cuando *El Misterio de la Navidad Robada* esté en Amazon: cambiar en `escape-room-navideno-para-ninos.md` la frase «Lo enlazaremos aquí en cuanto esté disponible en Amazon» por el enlace al libro (también en `calendario-de-adviento-casero-para-ninos.md`).
+- [x] (5 dic) Cuando *El Misterio de la Navidad Robada* esté en Amazon: cambiar en `escape-room-navideno-para-ninos.md` la frase «Lo enlazaremos aquí en cuanto esté disponible en Amazon» por el enlace al libro (también en `calendario-de-adviento-casero-para-ninos.md`).
 - [x] Cuenta de afiliados reabierta: etiqueta `cluemasters05-21` (8 nov). Usar enlaces https://www.amazon.es/dp/ASIN?tag=cluemasters05-21, no amzn.to.
 - [ ] Pasar la renovación del dominio a automática en DonDominio.
 - [ ] Subir a Pinterest los imprimibles de cada juego (enlazando al artículo).
