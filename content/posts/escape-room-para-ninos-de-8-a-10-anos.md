@@ -2,7 +2,7 @@
 title: "Escape Room para Niños de 8 a 10 Años: Gratis para Imprimir (PDF)"
 description: "Escape room para niños de 8 a 10 años gratis en PDF: el robo del diamante azul. Cifrado César, sopa de letras, sudoku y sospechosos, con soluciones."
 date: 2026-11-20
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["escape room", "niños", "imprimible", "casero", "cumpleaños"]
 categories: ["Diseño de Puzzles"]
@@ -20,6 +20,9 @@ cover:
 A los 8–10 años los niños ya leen con soltura, les encantan los códigos secretos y quieren retos «de mayores». Este **escape room para niños de 8 a 10 años** está pensado justo para eso: cuatro pruebas encadenadas, un poco más difíciles que las de los pequeños, y un candado final que solo se abre con tres números.
 
 Todo lo que hay que imprimir está en este artículo, gratis, con las soluciones para el adulto al final. Sirve para una tarde en casa, un cumpleaños o una actividad en clase.
+
+> **Respuesta rápida:** un buen escape room para niños de 8 a 10 años tiene 4 pruebas encadenadas de tipos distintos (un mensaje cifrado, una sopa de letras con mensaje oculto, un sudoku 4×4 y un acertijo de lógica con sospechosos) y dura entre 40 y 60 minutos. A esa edad ya leen con soltura, así que se pueden usar códigos y lógica de verdad.
+
 
 > 📥 **[Descarga el juego completo en PDF](/pdf/escape-room-ninos-8-10-anos.pdf)** (7 páginas: instrucciones, las 4 pruebas, soluciones y diploma de agente). Gratis para uso personal y en el aula.
 
@@ -126,6 +129,27 @@ Con los tres números (**7-3-5**) se abre la caja. Dentro puedes poner:
 - **Para 10–11 años:** quita la pista del César («3 puestos») y deja que lo descubran probando.
 - **Para un cumpleaños con muchos niños:** imprime dos juegos y haced dos equipos a contrarreloj.
 - **Para clase:** cada grupo resuelve una prueba y se pasan los números entre equipos para abrir la caja.
+
+---
+
+## Preguntas frecuentes
+
+### ¿Qué acertijos funcionan con niños de 8 a 10 años?
+Los de lógica sencilla y los de pensar «de lado». Algunos con respuesta que puedes usar como pistas extra:
+- **¿Qué tiene agujas pero no sabe coser?** El reloj.
+- **Si me nombras, desaparezco. ¿Qué soy?** El silencio.
+- **Cuanto más grande es, menos se ve. ¿Qué es?** La oscuridad.
+- **¿Qué se moja mientras seca?** La toalla.
+- **El padre de Ana tiene cinco hijas: Lala, Lele, Lili y Lolo. ¿Cómo se llama la quinta?** Ana.
+
+### ¿Cómo hacer pistas para un escape room de niños?
+Cada pista debe dar una sola información útil (un número, un lugar, una palabra) y llevar a la siguiente. Escríbelas en papel de colores distintos para que los niños sepan cuáles ya han encontrado, y escóndelas en sitios con sentido dentro de la historia: debajo del sofá, dentro de un libro, en el congelador.
+
+### ¿Cuánto tiempo hay que darles?
+60 minutos es buena medida: da tensión sin agobiar. Si van muy rápido, añade una prueba extra; si se atascan, da una pista pequeña cada 10 minutos.
+
+### ¿Sirve para un cumpleaños con muchos niños?
+Sí: imprime dos copias del juego y haz dos equipos de 3 o 4 que compitan a contrarreloj. Funciona también en clase, repartiendo una prueba por grupo.
 
 ---
 

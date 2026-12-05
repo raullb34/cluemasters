@@ -2,7 +2,7 @@
 title: "Escape Room en Casa para Adultos por Menos de 20 € (Juego Gratis en PDF)"
 description: "Escape room casero para adultos y adolescentes, gratis en PDF: Invasión en Clue Street 13. 4 pruebas, mensaje cifrado y materiales por menos de 20 €."
 date: 2026-11-08
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["escape room", "casero", "imprimible", "low cost", "candados"]
 categories: ["Diseño de Puzzles"]
@@ -20,6 +20,9 @@ cover:
 ¿Quieres vivir la emoción de un escape room sin salir de casa y sin gastar una fortuna? En este artículo tienes un **juego completo y gratis** para montarlo en el salón por **menos de 20 €**: historia, cuatro pruebas encadenadas, el mensaje cifrado listo para imprimir y la lista exacta de materiales.
 
 Sirve para cumpleaños, noches en familia o una quedada con amigos.
+
+> **Respuesta rápida:** para montar un escape room en casa para adultos necesitas una historia, 3 o 4 pruebas encadenadas (un mensaje cifrado, un documento con un error, un circuito o laberinto) y una caja con candado de 3 cifras cuyo código salga de las pruebas. Se prepara en unos 30 minutos y cuesta entre 0 y 20 €; este juego completo está gratis en PDF.
+
 
 > 📥 **[Descarga el juego completo en PDF](/pdf/escape-room-invasion-clue-street-13.pdf)** (6 páginas: instrucciones, mensaje y clave, informe secreto, carta de victoria y soluciones). Gratis para uso personal y en el aula.
 
@@ -164,6 +167,25 @@ Los precios son orientativos. Si ya tienes un candado en casa, el juego te sale 
 - **Ten pistas preparadas.** Si llevan 10 minutos atascados en la misma prueba, dales una ayuda pequeña («¿Os habéis fijado en los números repetidos?»). Que se sientan listos importa más que el reloj; lo explicamos en [el arte de que tus jugadores se sientan genios](/posts/el-arte-de-que-tus-jugadores-se-sientan-genios/).
 - **Pon el reloj a la vista.** Un temporizador de 60 minutos en el móvil o la tele añade tensión gratis.
 - **Adapta la dificultad.** Para niños, pon la clave de símbolos a la vista. Para adultos, escóndela dentro de otra prueba.
+
+---
+
+## Preguntas frecuentes
+
+### ¿Cómo hacer un escape room en casa para adultos?
+Parte de una historia con un objetivo claro («desactivar el transmisor en 60 minutos»), diseña 3 o 4 pruebas de tipos distintos (código, lógica, observación) y haz que cada una dé una parte del código final. Esconde las pistas en sitios con sentido dentro de la historia y prueba el recorrido entero antes de jugar.
+
+### ¿Qué pruebas poner en un escape room casero?
+Las que mejor funcionan: mensajes cifrados (César, símbolos, Morse), documentos con un dato que no cuadra, objetos que hay que contar u ordenar, puzles que hay que montar y candados de letras o direccionales. Lo importante es variar: no repitas dos pruebas del mismo tipo seguidas.
+
+### ¿Cuántas pruebas necesita un escape room de una hora?
+Entre 4 y 6 para un grupo de adultos que juega por primera vez. Con niños o con jugadores sin experiencia, mejor 3 o 4.
+
+### ¿Se puede hacer un escape room como regalo?
+Sí, es una forma muy original de dar un regalo: el regalo va dentro de la caja final y cada prueba acerca al código. Funciona muy bien para cumpleaños, aniversarios o el amigo invisible.
+
+### ¿Cuánto cuesta montar un escape room en casa?
+Entre 0 y 20 € si reutilizas una caja y solo compras un candado de 3 cifras (6–10 €). Los escape rooms de mesa comerciales cuestan entre 15 y 30 € y suelen ser de un solo uso.
 
 ---
 

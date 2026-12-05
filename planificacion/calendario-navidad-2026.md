@@ -24,6 +24,12 @@ Las palabras clave son una primera apuesta. Cuando Search Console tenga datos nu
 | vie 11 dic | Escape room de Navidad para clase (para profesores) | escape room genially navidad; actividades de navidad para niños de primaria | Libros | Pendiente |
 | mar 15 dic | Escape room de Reyes Magos para niños | escape room reyes magos | Libro + afiliado | Pendiente |
 
+## Añadidos el 5 dic (preguntas largas, ver GEO-ANALYSIS.md)
+| Fecha objetivo | Artículo | Búsqueda objetivo | Estado |
+| :--- | :--- | :--- | :--- |
+| antes del 12 dic | Juegos para Nochebuena en familia (niños y adultos) | juegos para nochebuena en familia / para adultos / para niños | Pendiente (pico 24 dic) |
+| dic | Cómo hacer una búsqueda del tesoro en casa para niños (pistas imprimibles) | como hacer una busqueda del tesoro para niños / en casa / con pistas / para encontrar un regalo | Pendiente (todo el año) |
+
 Fuente de las búsquedas: [tendencias-2026-11.md](tendencias-2026-11.md).
 
 ## Tareas sueltas

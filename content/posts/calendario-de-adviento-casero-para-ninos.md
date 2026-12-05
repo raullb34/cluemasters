@@ -2,7 +2,7 @@
 title: "Calendario de Adviento Casero para Niños: 24 Retos para Imprimir (PDF)"
 description: "Calendario de Adviento casero para niños de 6 a 10 años: 24 retos de detective gratis en PDF, ideas para montarlo y soluciones con mensaje final."
 date: 2026-11-08
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["navidad", "niños", "imprimible", "calendario de adviento", "casero"]
 categories: ["Diseño de Puzzles"]
@@ -20,6 +20,9 @@ cover:
 Un **calendario de Adviento casero** no tiene por qué ser 24 chocolatinas. En este artículo tienes **24 retos de detective para imprimir gratis**: adivinanzas, códigos secretos, tinta invisible y pequeñas misiones. Cada día los niños resuelven uno y consiguen **una letra secreta**. El 23 de diciembre juntan todas las letras y descubren un mensaje final.
 
 Está pensado para niños de **6 a 10 años**, y cada reto lleva entre 5 y 15 minutos.
+
+> **Respuesta rápida:** en un calendario de Adviento para niños, además de (o en vez de) dulces, puedes poner un pequeño reto para cada día: una adivinanza, un código secreto, una manualidad o una misión en familia. Los retos crean una costumbre diaria de 5 a 15 minutos y, si cada uno da una letra, el 23 de diciembre forman un mensaje final.
+
 
 > 📥 **[Descarga el juego completo en PDF](/pdf/calendario-adviento-retos-detective.pdf)** (5 páginas: instrucciones, las 24 tarjetas y las soluciones con las letras secretas). Gratis para uso personal y en el aula.
 
@@ -108,6 +111,25 @@ Cuando el niño complete el reto del día, dale su letra. Las 22 primeras letras
 - **Día 16, huellas:** frota la punta de un lápiz blando en un papel, apoya el dedo, recoge la huella con celo y pégala en un folio blanco. Comparad las de toda la familia con una lupa.
 - **Día 19, tinta invisible:** la noche antes, escribe un mensaje corto con un bastoncillo mojado en zumo de limón y deja que se seque. **Un adulto** acerca el papel a una bombilla caliente o a un secador y el mensaje aparece en marrón.
 - **Día 24:** deja debajo del árbol una carta firmada por «el Jefe de Detectives del Polo Norte» felicitándoles por resolver los 23 casos.
+
+---
+
+## Preguntas frecuentes
+
+### ¿Qué poner en un calendario de Adviento para niños?
+Una mezcla funciona mejor que 24 chocolatinas: retos cortos (adivinanzas, códigos, búsquedas), pequeñas manualidades, planes en familia («hoy elegimos película») y algún detalle pequeño como pegatinas o un lápiz. Reserva los días de fin de semana para los retos más largos.
+
+### ¿Cómo hacer un calendario de Adviento casero fácil?
+Con 24 sobres numerados colgados de una cuerda con pinzas, o con 24 rollos de papel higiénico pegados en forma de árbol. Imprime las tarjetas de retos de este artículo, mete una en cada casilla y listo: se monta en una hora.
+
+### ¿Qué poner en un calendario de Adviento para adolescentes?
+Retos más difíciles (enigmas de lógica, códigos sin clave, preguntas de cultura general), vales por privilegios («hoy eliges la cena») y pequeños regalos útiles. A esa edad suele gustar más un misterio con historia, como los calendarios de escape room.
+
+### ¿Y si empiezo el calendario de Adviento tarde?
+No pasa nada: se pueden abrir dos o tres casillas el primer día para ponerse al día, o empezar la cuenta atrás el día que lo montéis y hacer los retos que queden hasta Nochebuena.
+
+### ¿Se puede imprimir gratis?
+Sí: las 24 tarjetas de retos y las soluciones están en el PDF gratuito del principio de este artículo, para uso personal y en el aula.
 
 ---
 

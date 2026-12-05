@@ -2,7 +2,7 @@
 title: "Escape Room de Navidad para Niños: Juego Gratis para Imprimir (PDF)"
 description: "Escape room de Navidad para niños de 6 a 10 años, gratis en PDF: ¿quién se comió las galletas de Papá Noel? 4 pruebas para imprimir, sospechosos y soluciones."
 date: 2026-11-08
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 draft: false
 tags: ["escape room", "navidad", "niños", "imprimible", "casero"]
 categories: ["Diseño de Puzzles"]
@@ -20,6 +20,9 @@ cover:
 Nochebuena. Los niños dejaron un plato de galletas para Papá Noel antes de irse a la cama… y por la mañana **el plato está vacío**. ¿Quién se las ha comido?
 
 Este **escape room navideño para niños** se monta en media hora con unos folios, un calcetín y una caja con candado. Funciona tanto la mañana de Navidad como en cualquier tarde de vacaciones. Todo lo que hay que imprimir está en este artículo, gratis.
+
+> **Respuesta rápida:** para hacer un escape room de Navidad para niños en casa necesitas una historia sencilla (por ejemplo, «¿quién se comió las galletas de Papá Noel?»), 3 o 4 pruebas encadenadas que den cada una un número, y una caja con candado que se abra con esos números. Con niños de 6 a 10 años, calcula entre 30 y 45 minutos de juego y media hora de preparación.
+
 
 > 📥 **[Descarga el juego completo en PDF](/pdf/escape-room-navidad-ninos.pdf)** (8 páginas: instrucciones, todas las pruebas, tarjetas de pistas, carta de Papá Noel y soluciones). Gratis para uso personal y en el aula.
 
@@ -134,6 +137,25 @@ Si os apetece, añadid al final un diploma de «Detective Oficial de la Navidad�
 | Chocolatinas o galletas | El premio | 2–3 € |
 
 ¿No tienes candado? Usa una caja normal precintada con cinta y una etiqueta: «Solo se abre diciendo el código en voz alta». Para cuando quieras dar el salto a candados de verdad, en la [guía de tipos de candados para escape room](/posts/guia-de-candados-para-tu-escape-room/) explicamos cuál conviene para niños.
+
+---
+
+## Preguntas frecuentes
+
+### ¿Cómo se hace un escape room para niños en casa?
+Elige una historia que los enganche, prepara entre 3 y 5 pruebas y haz que cada una lleve a la siguiente (un mensaje en código que dice dónde buscar, una pista escondida en un calcetín…). Lo más fácil es que cada prueba dé un número y que el final sea una caja con candado. Prueba tú el recorrido antes de que jueguen.
+
+### ¿Cuánto dura un escape room casero para niños?
+Entre 30 y 45 minutos para niños de 6 a 10 años. Más largo cansa: es mejor que terminen con ganas de repetir. Si ves que se atascan, da una pista pequeña a los 10 minutos de estar parados en la misma prueba.
+
+### ¿Qué pruebas son las mejores para niños de 6 años?
+Las que no necesitan leer mucho: laberintos, buscar objetos escondidos, contar cosas, encontrar diferencias y códigos de dibujos. A partir de 8 años ya funcionan los mensajes cifrados, las sopas de letras y los acertijos de lógica.
+
+### ¿Se puede hacer sin candado?
+Sí. Usa una caja de zapatos cerrada con cinta y una etiqueta que diga «solo se abre diciendo el código en voz alta». Pierde algo del «clic» final, pero los niños lo disfrutan igual.
+
+### ¿Cuántos niños pueden jugar a la vez?
+Lo ideal son de 2 a 5. Si son más, haz dos equipos con dos copias del juego y que compitan contra el reloj.
 
 ---
 
