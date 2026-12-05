@@ -27,7 +27,7 @@ Las palabras clave son una primera apuesta. Cuando Search Console tenga datos nu
 ## Añadidos el 5 dic (preguntas largas, ver GEO-ANALYSIS.md)
 | Fecha objetivo | Artículo | Búsqueda objetivo | Estado |
 | :--- | :--- | :--- | :--- |
-| antes del 12 dic | Juegos para Nochebuena en familia (niños y adultos) | juegos para nochebuena en familia / para adultos / para niños | Pendiente (pico 24 dic) |
+| antes del 12 dic | Juegos para Nochebuena en familia (niños y adultos) | juegos para nochebuena en familia / para adultos / para niños | ✅ Escrito el 5 dic, con bingo en PDF (pico 24 dic) |
 | dic | Cómo hacer una búsqueda del tesoro en casa para niños (pistas imprimibles) | como hacer una busqueda del tesoro para niños / en casa / con pistas / para encontrar un regalo | Pendiente (todo el año) |
 
 Fuente de las búsquedas: [tendencias-2026-11.md](tendencias-2026-11.md).

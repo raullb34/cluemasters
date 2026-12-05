@@ -7,6 +7,7 @@ soluciones para el adulto y una última página con más juegos y los libros.
 import html
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -191,6 +192,52 @@ def adultos():
         more(kids=False),
     ]
 
+TRIVIAL = [
+    ("¿Cómo se llama el reno de la nariz roja?", "Rudolph"),
+    ("¿Cuáles son los nombres de los tres Reyes Magos?", "Melchor, Gaspar y Baltasar"),
+    ("¿Cuántas uvas se comen en Nochevieja?", "12"),
+    ("¿Qué día se celebra el Sorteo Extraordinario de Navidad?", "El 22 de diciembre"),
+    ("¿Cómo se llama el tronco que «caga» regalos en Cataluña?", "El Tió de Nadal"),
+    ("¿Qué personaje trae los regalos en el País Vasco y Navarra?", "El Olentzero"),
+    ("¿Cómo se dice «Feliz Navidad» en inglés?", "Merry Christmas"),
+    ("Completa el villancico: «Ande, ande, ande, la…»", "Marimorena"),
+    ("¿Cuántos días hay del 24 de diciembre al 6 de enero, ambos incluidos?", "14"),
+    ("¿Qué dulce navideño puede ser «blando» o «duro»?", "El turrón"),
+    ("¿En qué película un niño se queda solo en casa en Navidad?", "Solo en casa"),
+    ("¿Qué personaje verde odia la Navidad y roba los regalos?", "El Grinch"),
+    ("¿Qué día se gastan bromas por los Santos Inocentes?", "El 28 de diciembre"),
+    ("¿Qué se pone en lo alto del árbol de Navidad?", "Una estrella"),
+    ("¿Qué dos animales calientan al niño en el belén?", "La mula y el buey"),
+    ("¿Qué dos sorpresas esconde el roscón de Reyes?", "Una figurita y un haba"),
+    ("¿Cómo se llama el muñeco de nieve de «Frozen»?", "Olaf"),
+    ("¿Cuántas campanadas suenan a medianoche en Nochevieja?", "12"),
+    ("¿De qué país viene la tradición del árbol de Navidad?", "De Alemania"),
+    ("¿Qué deja la gente a Papá Noel junto a la chimenea en muchos países?", "Galletas y leche"),
+]
+
+
+def bingo():
+    words = "Papá Noel · Reno · Estrella · Turrón · Belén · Regalo · Árbol · Muñeco de nieve · Villancico · Campana · "             "Calcetín · Vela · Polvorón · Reyes Magos · Uvas · Bola · Galleta · Nieve · Trineo · Elfo · Roscón · Lazo · Chimenea · Zambomba"
+    q = "".join(f"<li>{a}</li>" for a, _ in TRIVIAL)
+    return "bingo-navidad", [
+        cover("Bingo navideño", "Juego para Nochebuena en familia, de 4 a 99 años",
+              [("Jugadores", "2 a 12 (6 cartones distintos; imprime más copias si sois más)"),
+               ("Duración", "10–20 minutos por partida"), ("Necesitas", "Impresora, tijeras, un cuenco y fichas (lentejas, garbanzos o botones)")],
+              ["Imprime las tres hojas de cartones (dos por hoja) y recórtalos.",
+               "Imprime la hoja de fichas para cantar, recórtalas y mételas en un cuenco o un gorro de Papá Noel.",
+               "Un adulto saca las fichas de una en una y las lee en voz alta. Los que no saben leer juegan con un mayor al lado.",
+               "Cada jugador tapa la palabra si la tiene en su cartón. Quien complete una fila canta «¡línea!»; quien tape todo el cartón, «¡bingo!».",
+               "Premio: un turrón, elegir el villancico o librarse de recoger la mesa."]),
+        sheet("bingo-navidad/cartones-1.svg"),
+        sheet("bingo-navidad/cartones-2.svg"),
+        sheet("bingo-navidad/cartones-3.svg"),
+        sheet("bingo-navidad/fichas-para-cantar.svg"),
+        page(f'<h2>Extra: trivial de Navidad (20 preguntas)</h2><ol>{q}</ol>'),
+        solutions([(f"{i + 1}. {a}", b) for i, (a, b) in enumerate(TRIVIAL)],
+                  f'<p style="margin-top:6mm"><b>Las 24 palabras del bingo:</b> {words}.</p>'),
+        more(),
+    ]
+
 
 def build(name, pages):
     OUT.mkdir(parents=True, exist_ok=True)
@@ -201,9 +248,15 @@ def build(name, pages):
         out = OUT / f"{name}.pdf"
         subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                         f"--print-to-pdf={out}", src.as_uri()], check=True, capture_output=True, timeout=120)
+        for _ in range(20):  # Edge a veces termina antes de escribir el fichero
+            if out.exists():
+                break
+            time.sleep(0.5)
     print("ok", out.name, out.stat().st_size // 1024, "KB")
 
 
 if __name__ == "__main__":
-    for fn in (navidad, museo, adviento, adultos):
-        build(*fn())
+    import sys
+    games = {f.__name__: f for f in (navidad, museo, adviento, adultos, bingo)}
+    for name in (sys.argv[1:] or games):
+        build(*games[name]())
